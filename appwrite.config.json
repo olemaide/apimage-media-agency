@@ -1,0 +1,21 @@
+{
+  "projectId": "6a3b162d00261523c1fd",
+  "endpoint": "https://fra.cloud.appwrite.io/v1",
+  "projectName": "filmcope",
+  "functions": [
+    {
+      "$id": "digistore24-webhook",
+      "name": "Digistore24 Webhook",
+      "enabled": true,
+      "logging": true,
+      "runtime": "node-22",
+      "scopes": [],
+      "events": [],
+      "schedule": "",
+      "timeout": 15,
+      "entrypoint": "src/main.js",
+      "commands": "npm install",
+      "path": "functions/digistore24-webhook"
+    }
+  ]
+}
